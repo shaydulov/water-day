@@ -179,6 +179,9 @@
         max-height: calc(100vh - 78px);
         overflow-y: auto;
       }
+      nav li{
+        width: 100%;
+      }
       nav.active {
         transform: translateY(0);
         opacity: 1;
